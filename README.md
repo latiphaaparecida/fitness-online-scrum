@@ -1,4 +1,4 @@
-# 🏋️ Fitness Online — Planejamento Ágil com Scrum
+# Fitness Online — Planejamento Ágil com Scrum
 
 ![Metodologia](https://img.shields.io/badge/metodologia-Scrum-blue)
 ![Ferramenta](https://img.shields.io/badge/ferramenta-Trello-0052CC)
@@ -7,9 +7,9 @@
 
 Trabalho acadêmico de **Projeto de Software** em que apliquei o **Scrum** para planejar o desenvolvimento de um aplicativo de treinos em casa, desde o levantamento de requisitos até a organização do backlog em um quadro Kanban no Trello.
 
-> ℹ️ **Este repositório é de documentação e gestão de projeto.** Ele não contém código-fonte nem um aplicativo funcionando: o trabalho consistiu em planejar o produto, e não em programá-lo.
+> **Este repositório é de documentação e gestão de projeto.** Ele não contém código-fonte nem um aplicativo funcionando: o trabalho consistiu em planejar o produto, e não em programá-lo.
 
-## 📌 Contexto
+## Contexto
 
 | | |
 |---|---|
@@ -19,11 +19,11 @@ Trabalho acadêmico de **Projeto de Software** em que apliquei o **Scrum** para 
 | **Ano** | 2024 |
 | **Autora** | Latipha Ribeiro |
 
-## 🎯 Objetivo
+## Objetivo
 
 Definir, a partir de pedidos de um cliente fictício, o que um aplicativo de exercícios em casa ("Treino App: Exercícios em Casa" / "Fitness Online") precisaria ter, e organizar esse trabalho segundo o Scrum: backlog do produto, priorização e acompanhamento visual das tarefas.
 
-## 📋 Requisitos levantados (solicitações do cliente)
+## Requisitos levantados (solicitações do cliente)
 
 1. **Personalização de treinos:** adaptar treinos a objetivos, exercícios preferidos e nível de condicionamento.
 2. **Catálogo de exercícios:** vídeos explicativos, instruções e opções para iniciantes, intermediários e avançados.
@@ -34,7 +34,7 @@ Definir, a partir de pedidos de um cliente fictício, o que um aplicativo de exe
 7. **Dietas e nutrição:** monitoramento nutricional e sugestão de planos de dieta.
 8. **Avaliações e feedback:** sistema para avaliar a eficácia dos treinos e a qualidade dos vídeos e instruções.
 
-## 🗂️ Backlog do produto
+## Backlog do produto
 
 **1. Funcionalidades essenciais**
 - Registro do usuário
@@ -56,7 +56,7 @@ Definir, a partir de pedidos de um cliente fictício, o que um aplicativo de exe
 - Treino guiado por áudio
 - Gamificação (desafios, recompensas e missões)
 
-## 🥇 Priorização
+## Priorização
 
 Ordem definida no trabalho:
 
@@ -68,11 +68,11 @@ Ordem definida no trabalho:
 6. Integração com dispositivos
 7. Comunidade e motivação
 
-## 📊 Quadro Scrum/Kanban (Trello)
+## Quadro Scrum/Kanban (Trello)
 
 O trabalho inclui um **exemplo de quadro** para um estágio avançado de desenvolvimento do aplicativo, montado no Trello:
 
-![Quadro Scrum no Trello](imagens/quadro-trello.png)
+![Quadro Scrum no Trello](quadro-trello.png)
 
 | Coluna | Cartões |
 |---|---|
@@ -84,13 +84,13 @@ O trabalho inclui um **exemplo de quadro** para um estágio avançado de desenvo
 
 > O quadro é uma **simulação didática** do andamento de um projeto, criada para o trabalho. Não representa um aplicativo que foi desenvolvido.
 
-## 💡 Conclusões do trabalho
+## Conclusões do trabalho
 
 - O Scrum organiza o trabalho em ciclos curtos chamados **Sprints** (de duas a quatro semanas), com planejamento, execução, revisão e ajuste.
 - Metodologias ágeis permitem responder mais rápido a mudanças e favorecem colaboração, transparência e adaptação contínua.
 - O backlog pode ser reorganizado e priorizado conforme as necessidades do usuário e do produto.
 
-## 🧰 O que este projeto demonstra
+## O que este projeto demonstra
 
 - Levantamento e organização de requisitos
 - Criação e priorização de backlog
@@ -98,15 +98,14 @@ O trabalho inclui um **exemplo de quadro** para um estágio avançado de desenvo
 - Uso do Trello para gestão visual de tarefas
 - Documentação técnica
 
-## 📁 Estrutura do repositório
+## Estrutura do repositório
 
 ```
 fitness-online-scrum/
 ├── README.md
-└── imagens/
-    └── quadro-trello.png             # quadro Kanban extraído do trabalho
+└── quadro-trello.png                 # quadro Kanban extraído do trabalho
 ```
 
-## ▶️ Como executar
+## Como executar
 
 Não se aplica: o repositório contém apenas documentação.
